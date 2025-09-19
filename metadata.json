@@ -1,0 +1,5 @@
+{
+  "name": "PantryChef AI: Recipe Generator",
+  "description": "An intelligent recipe generator that creates delicious meal ideas based on the ingredients you have on hand. Powered by Google's Gemini API, it helps you reduce food waste and discover new culinary creations from your pantry.",
+  "requestFramePermissions": []
+}
